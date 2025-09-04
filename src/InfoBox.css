@@ -1,0 +1,32 @@
+.infobox {
+  background: white;
+  color: #333;
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  width: 320px;
+  transition: transform 0.3s;
+}
+
+.infobox:hover {
+  transform: translateY(-5px);
+}
+
+.infobox img {
+  width: 100%;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.infobox h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.infobox p {
+  font-size: 1rem;
+  margin: 0.3rem 0;
+}

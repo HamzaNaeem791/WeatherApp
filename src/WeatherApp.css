@@ -1,0 +1,95 @@
+/* 🌤 App Container */
+.weather-app {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px;
+  min-height: 100vh;
+  background: #f4f6f9; /* clean soft background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1100px;   /* keeps content centered */
+  margin: 0 auto;      /* center horizontally */
+  box-sizing: border-box;
+}
+
+/* 📌 Left Section */
+.left-panel {
+  flex: 1;
+  max-width: 350px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.left-panel h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+  text-align: center;
+}
+
+.left-panel h2 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 18px;
+  text-align: center;
+  color: #555;
+}
+
+.left-panel form {
+  display: flex;
+  gap: 10px;
+}
+
+.left-panel input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.left-panel input:focus {
+  border-color: #2196f3;
+  box-shadow: 0px 0px 5px rgba(33, 150, 243, 0.3);
+}
+
+.left-panel button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2196f3;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.left-panel button:hover {
+  background: #1976d2;
+}
+
+/* 📌 Right Section (Weather Card container) */
+.weather-card {
+  flex: 1;
+  max-width: 420px;
+}
+
+/* 📱 Responsive (no horizontal scroll on small screens) */
+@media (max-width: 900px) {
+  .weather-app {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-panel,
+  .weather-card {
+    max-width: 100%;
+  }
+}
+
